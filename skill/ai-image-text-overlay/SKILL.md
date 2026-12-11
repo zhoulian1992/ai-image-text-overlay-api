@@ -3,9 +3,13 @@ name: ai-image-text-overlay
 slug: ai-image-text-overlay
 version: 1.0.1
 displayName: AI 生图无字底图 + 代码精确叠字
+display_name: AI 生图无字底图 + 代码精确叠字
+display_name_en: AI Image Text Overlay
 summary: 图字分离工作流：让 AI 只出无字底图，再用字体引擎精确叠字或修复已有乱码图，支持自动换行、缺字检测、半透明暗板与去水印。
 homepage: https://github.com/zhoulian1992/ai-image-text-overlay-api
 description: 为图像叠加精确文字与修复乱码的通用方法：当视觉物料需要「生成式图像」与「不可出错的文字」（尤其中文、品牌名、标题、数字）时，让 AI 只产出无字底图，再由字体引擎精确渲染叠字导出。适用于：1) 修复已有 AI 生图中的乱码错字（保底图去错字再重叠）；2) 从零制作公众号/小红书/X 封面、海报、banner、证书；3) 同一底图批量换文案、做 A/B 测试、适配多平台宽高比；4) 去水印角标与复杂背景加暗板叠字。支持 Python + Pillow 与 MATLAB，成品无任何水印。
+description_zh: 为图像叠加精确文字与修复乱码的通用方法：让 AI 只产出无字底图，再由系统字体引擎精确渲染叠字导出。适用于修复已有 AI 生图中的乱码错字、制作公众号/小红书/X 无水印封面海报、一图多平台批量换文案，支持自动换行、缺字检测与半透明暗板。
+description_en: Generate clean no-text AI base visuals and overlay crisp, accurate CJK/Latin typography via system font engines. Eliminates AI-garbled text, repairs existing garbled images, removes corner watermarks, auto-wraps text, checks missing glyphs, and exports multi-platform aspect ratios.
 tags:
   - ai-image
   - chinese-typography
